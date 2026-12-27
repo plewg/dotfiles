@@ -49,3 +49,12 @@ mouse.enabled = true
 mouse.mods = "Control"
 binding = { key = "U", mods = "Control|Shift" }
 regex = "(ipfs:|ipns:|magnet:|mailto:|gemini://|gopher://|https://|http://|news:|file:|git://|ssh:|ftp://)[^\\u{0000}-\\u{001F}\\u{007F}-\\u{009F}<>\"\\s{-}\\^⟨⟩`\\\\]+"
+
+[keyboard]
+bindings = [
+    # Mac-style Command + Left / Right (built-in MacBook keyboards)
+    { key = "Left", mods = "Command", chars = "\u001bOH", mode = "AppCursor" },
+    { key = "Left", mods = "Command", chars = "\u001b[H", mode = "~AppCursor" },
+    { key = "Right", mods = "Command", chars = "\u001bOF", mode = "AppCursor" },
+    { key = "Right", mods = "Command", chars = "\u001b[F", mode = "~AppCursor" },
+]
